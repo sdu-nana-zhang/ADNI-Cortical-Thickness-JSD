@@ -8,5 +8,5 @@
   ],
   "Q_THRESHOLD": 0.05,
   "implementation_id": "raw_jsd_CNAD_mixed_CR1_v2_latest",
-  "protocol_sha256": "latest_ADNI_770_model"
+  "protocol_sha256": "adni_cn_ad_edges_v3"
 }
