@@ -11,7 +11,7 @@ fail<-list();nr<-0
 for(k in 1:1891)for(m in c('L0','L1'))if(!isTRUE(recs[[k]]$models[[m]]$valid)){nr<-nr+1;fail[[nr]]<-data.frame(EDGE_ID=k,MODEL=m,ERROR=recs[[k]]$models[[m]]$error)}
 if(nr>0){write(do.call(rbind,fail),'audit/incomplete_models.csv');stop(paste(nr,'edge models do not have valid fits; do not silently reduce the inference family'))}
 res<-list();coefs<-list();vars<-list();diagnostic<-list();ii<-0
-signature<-'latest_ADNI_770_model'
+signature<-'adni_cn_ad_edges_v3'
 for(k in 1:1891){
  stopifnot(identical(recs[[k]]$input_signature,signature))
  for(m in c('L0','L1')){
