@@ -1,10 +1,10 @@
 {
-  "n_participants": 770,
-  "n_mri": 3593,
+  "n_participants": 761,
+  "n_mri": 3537,
   "baseline_groups": {
-    "CN": 180,
-    "MCI": 412,
-    "AD": 178
+    "CN": 175,
+    "MCI": 409,
+    "AD": 177
   },
   "classifier": {
     "n": 352,
