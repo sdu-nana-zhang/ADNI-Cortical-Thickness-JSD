@@ -4,7 +4,7 @@ suppressWarnings(Sys.setlocale('LC_CTYPE','.UTF-8'))
 suppressPackageStartupMessages(library(nlme));source(file.path(REPO_ROOT,'src/json_io.R'))
 root<-getwd();args<-commandArgs(trailingOnly=TRUE);worker<-if(length(args)>=1)as.integer(args[1]) else 1L;workers<-if(length(args)>=2)as.integer(args[2]) else 1L
 cfg<-fromJSON('protocol/frozen_config.json');implementation<-cfg$implementation_id
-input_signature<-'latest_ADNI_770_model'
+input_signature<-'adni_cn_ad_edges_v3'
 read<-function(f)read.csv(f,fileEncoding='UTF-8-BOM',check.names=FALSE,stringsAsFactors=FALSE)
 d<-read('inputs/covariates.csv');ed<-read('inputs/edge_dictionary.csv');N<-nrow(d);E<-nrow(ed)
 stopifnot(file.info('inputs/JSD_columnmajor_float64.bin')$size==8*N*E)
